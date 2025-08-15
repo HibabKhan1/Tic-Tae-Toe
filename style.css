@@ -1,0 +1,141 @@
+*{
+    margin:0;
+    padding:0;
+}
+h1{
+    padding:1rem;
+    color: #FFFFFF;
+}
+body{
+    background-color: #1E1E2F ;
+    text-align: center;
+}
+
+.container{
+    height:70vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #4FC3F7 ;
+}
+.game{
+    height:60vmin;
+    width:60vmin;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5vmin;
+}
+.box{
+    height: 18vmin;
+    width:18vmin;
+    border-radius: 1rem;
+    border:none;
+    box-shadow: 0 0 1rem rgba(0, 0 ,0 ,0.3);
+    font-size: 8vmin;
+    color:#FF6B6B;
+    background-color: #2E2E3E;
+}
+#resetbtn{
+    padding:1rem;
+    font-size:1.75rem;
+    background-color:#00C9A7;
+    color:#FFFFF0;
+    margin:1rem;
+    border-radius: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+#resetbtn:hover{
+    background-color: #00B28F;
+}
+
+.msg-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100vw;
+    background: rgba(0, 0, 0, 0.85);
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+    transition: all 0.3s ease-in-out;
+}
+
+#msg {
+    color: #00FFAB;
+    font-size: 6vmin;
+    font-weight: bold;
+    text-shadow: 0 0 20px #00FFAB, 0 0 40px #00FFAB;
+    animation: popIn 0.6s ease forwards;
+}
+
+@keyframes popIn {
+    0% {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+#new-btn {
+    padding: 1rem 2rem;
+    font-size: 1.75rem;
+    background: linear-gradient(135deg, #00C9A7, #00FFAB);
+    color: #1E1E2F;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(0, 255, 171, 0.4);
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+#new-btn:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #00B28F, #00FFAB);
+}
+
+/* Optional confetti container styling if you use confetti.js or canvas */
+#confetti-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    width: 100vw;
+    height: 100vh;
+    z-index: 9;
+}
+
+.hide {
+    display: none;
+}
+
+#turn-indicator{
+   color:#00FFF7;
+   font-weight: bold;
+   font-size: larger;
+}
+.container {
+    position: relative;
+    overflow: hidden;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #4FC3F7;
+    z-index: 1;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Ctext x='0' y='50' font-size='40' fill='rgba(0,0,50,0.07)'%3EX%3C/text%3E%3Ctext x='50' y='90' font-size='40' fill='rgba(0,0,50,0.07)'%3EO%3C/text%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 100px 100px;
+}
